@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 764a66485250985418845a49487fd478
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - kameraUtama: {instanceID: 0}
+  - titikMoncong: {instanceID: 0}
+  - suaraTembakan: {instanceID: 0}
+  - garisLaser: {instanceID: 0}
+  - prefabEfekTembakan: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
